@@ -2,29 +2,18 @@
 ## AIM :Use of Network commands in Real Time environment
 ## Software : Command Prompt And Network Protocol Analyzer
 ## Procedure: To do this EXPERIMENT- follows these steps:
-<BR>
+
 In this EXPERIMENT- students have to understand basic networking commands e.g cpdump, netstat, ifconfig, nslookup ,traceroute and also Capture ping and traceroute PDUs using a network protocol analyzer 
-<BR>
 All commands related to Network configuration which includes how to switch to privilege mode
-<BR>
 and normal mode and how to configure router interface and how to save this configuration to
-<BR>
 flash memory or permanent memory.
-<BR>
 This commands includes
-<BR>
 • Configuring the Router commands
-<BR>
 • General Commands to configure network
-<BR>
 • Privileged Mode commands of a router 
-<BR>
 • Router Processes & Statistics
-<BR>
 • IP Commands
-<BR>
 • Other IP Commands e.g. show ip route etc.
-<BR>
 ### Server Program
 ```
 
@@ -78,9 +67,9 @@ print("Server response:", response)
 
 # Close connection
 client.close()
-
 ```
-## Output
+
+## ouput
 <img width="757" height="255" alt="image" src="https://github.com/user-attachments/assets/4717e141-00ab-48ee-9a2a-beacf6ac37b0" />
 <img width="752" height="267" alt="image" src="https://github.com/user-attachments/assets/d1111767-dbf5-47ba-aba4-07a29efb7381" />
 
