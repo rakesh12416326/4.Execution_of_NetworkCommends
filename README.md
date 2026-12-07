@@ -70,11 +70,10 @@ print("Server response:", response)
 client.close()
 ```
 
-## ouput
+## Output
 
 <img width="757" height="255" alt="image" src="https://github.com/user-attachments/assets/4717e141-00ab-48ee-9a2a-beacf6ac37b0" />
 <img width="752" height="267" alt="image" src="https://github.com/user-attachments/assets/d1111767-dbf5-47ba-aba4-07a29efb7381" />
-
 
 ## Result
 Thus Execution of Network commands Performed 
